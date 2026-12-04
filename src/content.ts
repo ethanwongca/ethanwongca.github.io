@@ -4,7 +4,6 @@ import type { Entry, Highlight, Link, NewsItem, Page, Profile, Publication } fro
 
 export const PROFILE: Profile = {
   name: "Ethan Parker Wong",
-  affiliation: ["MSc Computer Science", "University of Toronto"],
   email: { user: "ewong", domain: "cs.toronto.edu" }, // split in two so scrapers can't read the address from the source
   links: [
     { kind: "Scholar", label: "Google Scholar", url: "https://scholar.google.com/citations?user=6uV1dXIAAAAJ&hl=en" },
