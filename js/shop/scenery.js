@@ -1,5 +1,5 @@
-import { sill } from "./layout.js";
-import { R, ell, rng } from "./pixel.js";
+import { sill } from "./layout.js?v=mx8i39hx";
+import { R, ell, rng } from "./pixel.js?v=mx8i39hx";
 export function drawOutside(g, L) {
     const r = rng(11), { win } = L, B = sill(L), X0 = win.x, X1 = win.x + win.w;
     ["#6f6aa6", "#8a79b0", "#a986b3", "#c98fae", "#e59ea3", "#f2b291", "#f7c78a"].forEach((c, i) => R(g, X0, win.y + i * 7, win.w, 7, c));
