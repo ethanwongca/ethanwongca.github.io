@@ -73,6 +73,8 @@ export type ProfileLink = Link & { kind: string };
 
 export interface Profile {
   name: string;
+  /** Lines under the photo in the sidebar. */
+  affiliation: readonly string[];
   /**
    * Split in two so the full address never appears as one string in the page source, which keeps
    * simple scrapers from harvesting it. Leave either part empty to hide it.
