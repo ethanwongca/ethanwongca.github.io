@@ -1,0 +1,35 @@
+/* The noodle shop page: one pixel-art canvas, scaled to fit the window, with a few HTML overlays. */
+:root {
+  --bg: #2b1d14;
+  --wood: #8a5530;
+  --wood-dark: #4a2a18;
+  --cream: #fff4d6;
+  --pixel: "Pixelify Sans", ui-monospace, "Courier New", monospace;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; background: var(--bg); color: var(--cream); overscroll-behavior: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.shop { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 16px; }
+
+/* --ratio and --u (one art pixel in CSS px) are set from src/shop/main.ts for the active layout. */
+.scene {
+  position: relative; container-type: inline-size; flex: none;
+  width: min(100%, calc((100dvh - 80px) * var(--ratio, 1.6)));
+  background: #000; cursor: pointer; touch-action: manipulation; user-select: none; -webkit-tap-highlight-color: transparent;
+  box-shadow: 0 0 0 4px var(--wood), 0 0 0 8px var(--wood-dark), 0 24px 60px rgba(0, 0, 0, .55);
+}
+.scene canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+
+.decal { position: absolute; overflow: visible; pointer-events: none; }
+.decal text { font-family: var(--pixel); font-weight: 700; letter-spacing: 1.1px; paint-order: stroke; stroke: var(--wood-dark); stroke-width: 2.4; stroke-linejoin: round; }
+.d-name { fill: var(--cream); }
+.d-shadow { fill: #d99a2b; }
+
+.hud { position: absolute; pointer-events: none; font-family: var(--pixel); text-shadow: 0 calc(1 * var(--u)) 0 var(--wood-dark); }
+.score { position: absolute; top: calc(2 * var(--u)); right: calc(4 * var(--u)); font-size: calc(6 * var(--u)); letter-spacing: .05em; white-space: pre; }
+.prompt { position: absolute; inset: 0; margin: 0; display: grid; place-items: center; font-size: calc(7 * var(--u)); text-align: center; }
+
+.back { font: 500 15px var(--pixel); color: var(--cream); text-decoration: none; border-bottom: 1px solid transparent; }
+.back:hover, .back:focus-visible { border-color: var(--cream); outline: none; }
