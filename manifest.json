@@ -1,0 +1,16 @@
+{
+  "short_name": "Ethan Wong",
+  "name": "Ethan Parker Wong",
+  "icons": [
+    {
+      "src": "headshot.jpg",
+      "type": "image/jpeg",
+      "sizes": "any",
+      "purpose": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0b3d91",
+  "background_color": "#ffffff"
+}
