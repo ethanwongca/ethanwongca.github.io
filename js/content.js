@@ -1,6 +1,5 @@
 export const PROFILE = {
     name: "Ethan Parker Wong",
-    affiliation: ["MSc Computer Science", "University of Toronto"],
     email: { user: "ewong", domain: "cs.toronto.edu" },
     links: [
         { kind: "Scholar", label: "Google Scholar", url: "https://scholar.google.com/citations?user=6uV1dXIAAAAJ&hl=en" },
