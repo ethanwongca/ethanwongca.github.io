@@ -1,4 +1,4 @@
-import { R, ell, offscreen } from "./pixel.js?v=mx8i39hx";
+import { R, ell, offscreen } from "./pixel.js?v=mx9opgqh";
 const legs = (rects, c) => rects.map((r) => ({ r, c }));
 const ART = {
     capybara: {

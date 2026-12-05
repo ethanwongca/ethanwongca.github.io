@@ -1,7 +1,7 @@
-import { PAGES, PROFILE } from "./content.js?v=mx8i39hx";
-import { esc } from "./render/html.js?v=mx8i39hx";
-import { isShown, renderPage } from "./render/sections.js?v=mx8i39hx";
-import { renderSidebar } from "./render/sidebar.js?v=mx8i39hx";
+import { PAGES, PROFILE } from "./content.js?v=mx9opgqh";
+import { esc } from "./render/html.js?v=mx9opgqh";
+import { isShown, renderPage } from "./render/sections.js?v=mx9opgqh";
+import { renderSidebar } from "./render/sidebar.js?v=mx9opgqh";
 const $ = (id) => {
     const el = document.getElementById(id);
     if (!el)

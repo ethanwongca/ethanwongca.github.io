@@ -15,12 +15,12 @@ const L = {
     jianZhu: { label: "Dr. Jian Zhu", url: "https://lingjzhu.github.io/", tone: "pink" },
     cristinaConati: { label: "Dr. Cristina Conati", url: "https://www.cs.ubc.ca/people/cristina-conati", tone: "pink" },
     vector: { label: "Vector Institute", url: "https://vectorinstitute.ai/", tone: "pink" },
-    ea: { label: "Electronic Arts", url: "https://www.ea.com/en-ca/careers/teams/technology" },
-    amazon: { label: "Amazon", url: "https://www.amazon.science/tag/supply-chain-optimization-technologies" },
-    un: { label: "United Nations", url: "https://unite.un.org/en" },
+    ea: { label: "Electronic Arts", url: "https://www.ea.com/en-ca/careers/teams/technology", tone: "ea" },
+    amazon: { label: "Amazon", url: "https://www.amazon.science/tag/supply-chain-optimization-technologies", tone: "amazon" },
+    un: { label: "United Nations", url: "https://unite.un.org/en", tone: "un" },
 };
-const blue = (text) => ({ highlight: text, tone: "blue" });
 const pink = (text) => ({ highlight: text, tone: "pink" });
+const brand = ({ label, tone }) => ({ highlight: label, tone: tone ?? "blue" });
 const ABOUT = [
     [
         "I'm an MSc student in Computer Science at the ", pink("University of Toronto"), ", advised by ", L.yangXu,
@@ -29,13 +29,13 @@ const ABOUT = [
     ],
     [
         "Before Toronto, I did my BSc at ", pink("UBC"), ", where I worked with ", L.jianZhu,
-        " on NLP, interpretability and speech LLMs, and with ", L.cristinaConati,
+        " on NLP, mechanistic interpretability, and multimodal LLMs, and with ", L.cristinaConati,
         " on eye-tracking and human-AI interaction.",
     ],
     [
-        "I've also spent summers in industry: building AI agents at ", blue(L.ea.label),
-        ", visualizing ML forecasts at ", blue(L.amazon.label),
-        ", and exploring generative AI at the ", blue(L.un.label), ".",
+        "I've also spent summers in industry: building AI agents at ", brand(L.ea),
+        ", visualizing ML forecasts at ", brand(L.amazon),
+        ", and exploring generative AI at the ", brand(L.un), ".",
     ],
 ];
 const NEWS = [
@@ -47,11 +47,11 @@ const NEWS = [
 const PUBLICATIONS = [];
 const TALKS = [];
 const INDUSTRY = [
-    { when: "2026", title: "AI Engineer Intern", org: L.ea.label, url: L.ea.url,
+    { when: "2026", title: "AI Engineer Intern", org: L.ea.label, url: L.ea.url, tone: L.ea.tone,
         summary: "GameKit Next · Worked on AI agents and AI governance." },
-    { when: "2025", title: "Business Intelligence Engineer Intern", org: L.amazon.label, url: L.amazon.url,
+    { when: "2025", title: "Business Intelligence Engineer Intern", org: L.amazon.label, url: L.amazon.url, tone: L.amazon.tone,
         summary: "SCOT Forecasting · Visualized ML outputs, built databases and did full-stack development." },
-    { when: "2024", title: "AI Fellow", org: L.un.label, url: L.un.url,
+    { when: "2024", title: "AI Fellow", org: L.un.label, url: L.un.url, tone: L.un.tone,
         summary: "UN-OICT Innovation Unit · Analyzed open-source generative AI and built AI applications." },
 ];
 const RESEARCH = [

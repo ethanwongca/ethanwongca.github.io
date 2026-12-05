@@ -1,5 +1,5 @@
-import { esc, link } from "./html.js?v=mx8i39hx";
-import { profileLinks } from "./links.js?v=mx8i39hx";
+import { esc, link } from "./html.js?v=mx9opgqh";
+import { profileLinks } from "./links.js?v=mx9opgqh";
 const lines = (items) => items.map(esc).join("<br>");
 export const renderSidebar = (p) => `
   <div class="bar" aria-hidden="true"></div>

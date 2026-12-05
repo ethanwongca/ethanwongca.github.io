@@ -1,5 +1,5 @@
-import { PROFILE } from "../content.js?v=mx8i39hx";
-import { esc, link, maybeLink, rich } from "./html.js?v=mx8i39hx";
+import { PROFILE } from "../content.js?v=mx9opgqh";
+import { esc, link, maybeLink, rich } from "./html.js?v=mx9opgqh";
 const row = (label, body) => `<div class="row"><span class="row-label">${esc(label)}</span><div class="row-body">${body}</div></div>`;
 const entry = (e, sectionTone) => row(e.when, `<div><b>${esc(e.title)}</b> · ${maybeLink(e.org, e.url, "org", e.tone ?? sectionTone)}</div>` +
     (e.summary ? `<p class="summary">${esc(e.summary)}</p>` : ""));
