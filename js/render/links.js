@@ -1,7 +1,6 @@
-const emailLinks = ({ user, domain }) => {
+export const emailLink = ({ user, domain }) => {
     if (!user || !domain)
-        return [];
+        return undefined;
     const address = [user, domain].join("@");
-    return [{ kind: "Email", label: address, url: `mailto:${address}` }];
+    return { kind: "Email", label: address, url: `mailto:${address}` };
 };
-export const profileLinks = (p) => [...emailLinks(p.email), ...p.links].filter((l) => l.url);

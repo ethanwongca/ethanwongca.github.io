@@ -1,9 +1,9 @@
-import { PROFILE } from "../content.js?v=mx9opgqh";
-import { Ambient } from "./ambient.js?v=mx9opgqh";
-import { Runner } from "./game.js?v=mx9opgqh";
-import { pickLayout } from "./layout.js?v=mx9opgqh";
-import { offscreen } from "./pixel.js?v=mx9opgqh";
-import { drawOutside, drawRoom } from "./scenery.js?v=mx9opgqh";
+import { PROFILE } from "../content.js?v=mx9pb5d5";
+import { Ambient } from "./ambient.js?v=mx9pb5d5";
+import { Runner } from "./game.js?v=mx9pb5d5";
+import { pickLayout } from "./layout.js?v=mx9pb5d5";
+import { offscreen } from "./pixel.js?v=mx9pb5d5";
+import { drawOutside, drawRoom } from "./scenery.js?v=mx9pb5d5";
 function get(id, type) {
     const el = document.getElementById(id);
     if (!(el instanceof type))

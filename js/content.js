@@ -39,10 +39,10 @@ const ABOUT = [
     ],
 ];
 const NEWS = [
-    { when: "2026", text: ["Started my MSc at UofT with Dr. Yang Xu."] },
-    { when: "2026", text: ["Joined Electronic Arts as an AI Engineer Intern."] },
-    { when: "2026", text: ["Graduated from UBC with a BSc in Computer Science."] },
-    { when: "2025", text: ["Joined Amazon as a Business Intelligence Engineer Intern."] },
+    { when: "Sep 2026", text: ["Started my MSc at UofT with Dr. Yang Xu."] },
+    { when: "May 2026", text: ["Joined Electronic Arts as an AI Engineer Intern."] },
+    { when: "May 2026", text: ["Graduated from UBC with a BSc in Computer Science."] },
+    { when: "May 2025", text: ["Joined Amazon as a Business Intelligence Engineer Intern."] },
 ];
 const PUBLICATIONS = [];
 const TALKS = [];

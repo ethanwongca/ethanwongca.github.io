@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Ethan Parker Wong">
-<meta name="description" content="Ethan Parker Wong, MSc Computer Science at the University of Toronto and the Vector Institute.">
+<meta name="description" content="Ethan Wong (Ethan Parker Wong): MSc Computer Science student at the University of Toronto and Faculty Affiliate Researcher at the Vector Institute, working on cultural NLP and cognitive science. Previously at Electronic Arts, Amazon and the United Nations.">
 <meta name="theme-color" content="#0b3d91">
 <title>Ethan Parker Wong</title>
 <link rel="canonical" href="https://ethanwong.ca/">
@@ -20,22 +20,57 @@
 <link rel="manifest" href="manifest.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="styles/site.css?v=mx9opgqh">
-<script type="module" src="js/main.js?v=mx9opgqh"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles/site.css?v=mx9pb5d5">
+<!-- Marks that JavaScript is running, so only the current page shows (see .page in site.css). -->
+<script>document.documentElement.classList.add("js");</script>
+<!-- Who this is, for search engines: lets "Ethan Wong" and past employers lead here. No email, on purpose. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ethan Parker Wong",
+  "alternateName": "Ethan Wong",
+  "givenName": "Ethan",
+  "additionalName": "Parker",
+  "familyName": "Wong",
+  "url": "https://ethanwong.ca/",
+  "image": "https://ethanwong.ca/headshot.jpg",
+  "jobTitle": "MSc Student in Computer Science",
+  "affiliation": [
+    { "@type": "CollegeOrUniversity", "name": "University of Toronto", "url": "https://web.cs.toronto.edu/" },
+    { "@type": "ResearchOrganization", "name": "Vector Institute", "url": "https://vectorinstitute.ai/" }
+  ],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "University of British Columbia", "url": "https://www.cs.ubc.ca/" },
+    { "@type": "CollegeOrUniversity", "name": "McGill University", "url": "https://www.cs.mcgill.ca/" },
+    { "@type": "Organization", "name": "Electronic Arts", "url": "https://www.ea.com/" },
+    { "@type": "Organization", "name": "Amazon", "url": "https://www.amazon.science/" },
+    { "@type": "Organization", "name": "United Nations", "url": "https://unite.un.org/" }
+  ],
+  "knowsAbout": ["Natural language processing", "Cultural NLP", "Cognitive science", "Large language models", "Mechanistic interpretability", "Human-AI interaction"],
+  "sameAs": [
+    "https://scholar.google.com/citations?user=6uV1dXIAAAAJ",
+    "https://github.com/ethanwongca",
+    "https://www.linkedin.com/in/ethanwongca/"
+  ]
+}
+</script>
+<script type="module" src="js/main.js?v=mx9pb5d5"></script>
 </head>
 <body>
-<!-- Markup only. Content comes from src/content.ts; src/main.ts fills these in. -->
+<!-- Markup only. The build fills these in from src/content.ts; src/main.ts adds the email and switches pages. -->
 <div class="shell">
-  <aside class="sidebar" id="sidebar"></aside>
+  <aside class="sidebar" id="sidebar">
+  <div class="bar" aria-hidden="true"></div>
+  <h1 class="name"><span>Ethan</span> <span>Parker</span> <span>Wong</span></h1>
+  <img class="photo" src="headshot.jpg" alt="Ethan Parker Wong" width="480" height="480">
+  <p class="affiliation">MSc Computer Science<br>University of Toronto</p>
+  <dl class="links"><dt>Scholar</dt><dd><a href="https://scholar.google.com/citations?user=6uV1dXIAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></dd><dt>Code</dt><dd><a href="https://github.com/ethanwongca" target="_blank" rel="noopener">GitHub</a></dd><dt>Social</dt><dd><a href="https://www.linkedin.com/in/ethanwongca/" target="_blank" rel="noopener">LinkedIn</a></dd></dl>
+  <p class="location">43.7° N, 79.4° W<br>Toronto, Canada</p></aside>
   <div class="main">
-    <nav class="nav" id="nav" aria-label="Sections"></nav>
-    <main class="content" id="content">
-      <noscript><p class="prose">This site needs JavaScript to show its content. You can also find me on
-        <a href="https://scholar.google.com/citations?user=6uV1dXIAAAAJ&hl=en">Google Scholar</a>,
-        <a href="https://github.com/ethanwongca">GitHub</a> and
-        <a href="https://www.linkedin.com/in/ethanwongca/">LinkedIn</a>.</p></noscript>
-    </main>
+    <nav class="nav" id="nav" aria-label="Sections"><a href="#profile"><span class="num">01</span>Profile</a><a href="#experience"><span class="num">02</span>Experience</a><a href="#publications"><span class="num">03</span>Publications</a></nav>
+    <main class="content" id="content"><div class="page active" data-page="profile"><section class="sec"><header class="sec-head"><span class="num">1.0</span><h2>About</h2></header><p class="prose">I&#39;m an MSc student in Computer Science at the <span class="tone-pink">University of Toronto</span>, advised by <a href="https://www.cs.toronto.edu/~yangxu/index.html" class="tone-pink" target="_blank" rel="noopener">Dr. Yang Xu</a>, and a Faculty Affiliate Researcher at the <a href="https://vectorinstitute.ai/" class="tone-pink" target="_blank" rel="noopener">Vector Institute</a>. I do research in cultural NLP and cognitive science.</p><p class="prose">Before Toronto, I did my BSc at <span class="tone-pink">UBC</span>, where I worked with <a href="https://lingjzhu.github.io/" class="tone-pink" target="_blank" rel="noopener">Dr. Jian Zhu</a> on NLP, mechanistic interpretability, and multimodal LLMs, and with <a href="https://www.cs.ubc.ca/people/cristina-conati" class="tone-pink" target="_blank" rel="noopener">Dr. Cristina Conati</a> on eye-tracking and human-AI interaction.</p><p class="prose">I&#39;ve also spent summers in industry: building AI agents at <span class="tone-ea">Electronic Arts</span>, visualizing ML forecasts at <span class="tone-amazon">Amazon</span>, and exploring generative AI at the <span class="tone-un">United Nations</span>.</p></section><section class="sec"><header class="sec-head"><span class="num">1.1</span><h2>News</h2></header><div class="row"><span class="row-label">Sep 2026</span><div class="row-body">Started my MSc at UofT with Dr. Yang Xu.</div></div><div class="row"><span class="row-label">May 2026</span><div class="row-body">Joined Electronic Arts as an AI Engineer Intern.</div></div><div class="row"><span class="row-label">May 2026</span><div class="row-body">Graduated from UBC with a BSc in Computer Science.</div></div><div class="row"><span class="row-label">May 2025</span><div class="row-body">Joined Amazon as a Business Intelligence Engineer Intern.</div></div></section></div><div class="page" data-page="experience"><section class="sec"><header class="sec-head"><span class="num">2.0</span><h2>Industry</h2></header><div class="row"><span class="row-label">2026</span><div class="row-body"><div><b>AI Engineer Intern</b> · <a href="https://www.ea.com/en-ca/careers/teams/technology" class="org tone-ea" target="_blank" rel="noopener">Electronic Arts</a></div><p class="summary">GameKit Next · Worked on AI agents and AI governance.</p></div></div><div class="row"><span class="row-label">2025</span><div class="row-body"><div><b>Business Intelligence Engineer Intern</b> · <a href="https://www.amazon.science/tag/supply-chain-optimization-technologies" class="org tone-amazon" target="_blank" rel="noopener">Amazon</a></div><p class="summary">SCOT Forecasting · Visualized ML outputs, built databases and did full-stack development.</p></div></div><div class="row"><span class="row-label">2024</span><div class="row-body"><div><b>AI Fellow</b> · <a href="https://unite.un.org/en" class="org tone-un" target="_blank" rel="noopener">United Nations</a></div><p class="summary">UN-OICT Innovation Unit · Analyzed open-source generative AI and built AI applications.</p></div></div></section><section class="sec"><header class="sec-head"><span class="num">2.1</span><h2>Research</h2></header><div class="row"><span class="row-label">Now</span><div class="row-body"><div><b>Faculty Affiliate Researcher</b> · <a href="https://vectorinstitute.ai/" class="org tone-pink" target="_blank" rel="noopener">Vector Institute</a></div></div></div><div class="row"><span class="row-label">2026 – Now</span><div class="row-body"><div><b>Research Assistant</b> · <a href="https://www.cs.toronto.edu/~yangxu/index.html" class="org tone-pink" target="_blank" rel="noopener">Cognitive Lexicon Lab, UofT</a></div><p class="summary">Culture and language in LLMs, with Dr. Yang Xu.</p></div></div><div class="row"><span class="row-label">2024 – 2026</span><div class="row-body"><div><b>Research Assistant</b> · <a href="https://lingjzhu.github.io/" class="org tone-pink" target="_blank" rel="noopener">SLIME-Lab, UBC</a></div><p class="summary">NLP, interpretability and speech research, under Dr. Jian Zhu.</p></div></div><div class="row"><span class="row-label">2025</span><div class="row-body"><div><b>Research Assistant</b> · <a href="https://www.cs.ubc.ca/cs-research/lci/research-groups/human-ai-interaction/" class="org tone-pink" target="_blank" rel="noopener">Human-AI Interaction Lab, UBC</a></div><p class="summary">Eye-tracking and human-AI interaction, under Dr. Cristina Conati.</p></div></div><div class="row"><span class="row-label">2023</span><div class="row-body"><div><b>CS Research Mentorship Scholar</b> · <a href="https://research.google/programs-and-events/past-programs/csrmp/" class="org tone-blue" target="_blank" rel="noopener">Google CSRMP</a></div></div></div></section><section class="sec"><header class="sec-head"><span class="num">2.2</span><h2>Teaching</h2></header><p class="sec-sub">University of Toronto</p><div class="row"><span class="row-label">Winter 2027</span><div class="row-body"><div><b>CSC2611: Computational Models of Semantic Change</b> · <span class="org">Teaching Assistant</span></div></div></div><div class="row"><span class="row-label">Winter 2027</span><div class="row-body"><div><b>CSC384: Introduction to Artificial Intelligence</b> · <span class="org">Teaching Assistant</span></div></div></div><div class="row"><span class="row-label">Fall 2026</span><div class="row-body"><div><b>CSC110: Foundations of Computer Science I</b> · <span class="org">Teaching Assistant</span></div></div></div></section><section class="sec"><header class="sec-head"><span class="num">2.3</span><h2>Education</h2></header><div class="row"><span class="row-label">2026 – Now</span><div class="row-body"><div><b>MSc Computer Science</b> · <a href="https://web.cs.toronto.edu/" class="org tone-pink" target="_blank" rel="noopener">University of Toronto</a></div><p class="summary">Culture and multimodal LLMs, advised by Dr. Yang Xu.</p></div></div><div class="row"><span class="row-label">2024 – 2026</span><div class="row-body"><div><b>BSc Computer Science</b> · <a href="https://www.cs.ubc.ca/" class="org tone-pink" target="_blank" rel="noopener">University of British Columbia</a></div><p class="summary">Graduated with Honours · GPA 4.33 / 4.33.</p></div></div><div class="row"><span class="row-label">2022 – 2024</span><div class="row-body"><div><b>BSc Computer Science (transferred to UBC)</b> · <a href="https://www.cs.mcgill.ca/" class="org tone-pink" target="_blank" rel="noopener">McGill University</a></div><p class="summary">GPA 3.94 / 4.00.</p></div></div></section></div><div class="page" data-page="publications"><section class="sec"><header class="sec-head"><span class="num">3.0</span><h2>Papers</h2></header><p class="prose muted">Coming soon.</p></section></div></main>
     <footer class="footer"><a href="shop.html"><span aria-hidden="true">🍜</span> Visit the noodle shop</a></footer>
   </div>
 </div>

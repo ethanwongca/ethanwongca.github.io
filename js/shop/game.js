@@ -1,6 +1,6 @@
-import { ground } from "./layout.js?v=mx9opgqh";
-import { ell, pick } from "./pixel.js?v=mx9opgqh";
-import { ANIMALS, OBSTACLES } from "./sprites.js?v=mx9opgqh";
+import { ground } from "./layout.js?v=mx9pb5d5";
+import { ell, pick } from "./pixel.js?v=mx9pb5d5";
+import { ANIMALS, OBSTACLES } from "./sprites.js?v=mx9pb5d5";
 const GRAVITY = 0.22;
 const JUMP_VELOCITY = -3.7;
 const START_SPEED = 1.2;
