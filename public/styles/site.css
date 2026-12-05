@@ -2,6 +2,9 @@
 :root {
   --accent: #0b3d91;          /* dark blue: bar, numbers, active tab, industry */
   --pink: #c2255c;            /* people and institutions */
+  --amazon: #ff6200;          /* orange */
+  --un: #009edb;              /* light blue */
+  --ea: #255af6;              /* blue */
   --ink: #111;
   --ink-2: #3b3b3b;
   --muted: #767676;
@@ -82,6 +85,17 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .tone-pink { color: var(--pink); }
 a.tone-pink { border-color: color-mix(in srgb, var(--pink) 30%, transparent); }
 a.tone-pink:hover { border-color: var(--pink); }
+.tone-amazon, .tone-un, .tone-ea { font-weight: 600; }
+.org.tone-amazon, .org.tone-un, .org.tone-ea { font-weight: 500; }
+.tone-amazon { color: var(--amazon); }
+.tone-un { color: var(--un); }
+.tone-ea { color: var(--ea); }
+a.tone-amazon { border-color: color-mix(in srgb, var(--amazon) 30%, transparent); }
+a.tone-un { border-color: color-mix(in srgb, var(--un) 30%, transparent); }
+a.tone-ea { border-color: color-mix(in srgb, var(--ea) 30%, transparent); }
+a.tone-amazon:hover { border-color: var(--amazon); }
+a.tone-un:hover { border-color: var(--un); }
+a.tone-ea:hover { border-color: var(--ea); }
 .prose + .prose { margin-top: 0; }
 
 .row { padding: 16px 0; border-bottom: 1px solid var(--line); }

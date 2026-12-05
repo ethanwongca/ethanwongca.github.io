@@ -1,7 +1,8 @@
 // The shape of everything the site can show. content.ts fills these in; render/ turns them into HTML.
 
-/** Accent colours for highlighted text: blue for industry, pink for people and institutions. */
-export type Tone = "blue" | "pink";
+/** Accent colours for highlighted text: blue for industry, pink for people and institutions,
+ *  and brand colours for specific companies. */
+export type Tone = "blue" | "pink" | "amazon" | "un" | "ea";
 
 export interface Link {
   label: string;
