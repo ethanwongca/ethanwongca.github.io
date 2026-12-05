@@ -1,8 +1,9 @@
-// Entry point: renders the sidebar and nav once, then shows the page named by the URL hash (#experience …).
-import { PAGES, PROFILE } from "./content.js";
-import { esc } from "./render/html.js";
-import { isShown, renderPage } from "./render/sections.js";
-import { renderSidebar } from "./render/sidebar.js";
+// Entry point. The build pre-renders the sidebar, nav and every page into index.html; this adds the email
+// and shows the page named by the URL hash (#experience …). When index.html hasn't been pre-rendered
+// (the dev server serves public/index.html as-is), it renders everything here first.
+import { PROFILE } from "./content.js";
+import { renderEmail, renderSidebar } from "./render/sidebar.js";
+import { pages, renderNav, renderPages } from "./render/site.js";
 
 const $ = (id: string): HTMLElement => {
   const el = document.getElementById(id);
@@ -10,16 +11,19 @@ const $ = (id: string): HTMLElement => {
   return el;
 };
 
-const pages = PAGES.filter((p) => p.sections.some(isShown));
-const pad = (n: number): string => String(n).padStart(2, "0");
-
+const sidebar = $("sidebar");
 const nav = $("nav");
 const content = $("content");
 
-$("sidebar").innerHTML = renderSidebar(PROFILE);
-nav.innerHTML = pages
-  .map((p, i) => `<a href="#${esc(p.id)}"><span class="num">${pad(i + 1)}</span>${esc(p.label)}</a>`)
-  .join("");
+if (!content.querySelector("[data-page]")) {
+  sidebar.innerHTML = renderSidebar(PROFILE);
+  nav.innerHTML = renderNav();
+  content.innerHTML = renderPages();
+}
+
+sidebar.querySelector(".links")?.insertAdjacentHTML("afterbegin", renderEmail(PROFILE));
+
+const pageEls = [...content.querySelectorAll<HTMLElement>("[data-page]")];
 
 function show(): void {
   const requested = location.hash.slice(1);
@@ -27,7 +31,7 @@ function show(): void {
   const page = pages[index];
   if (!page) return;
 
-  content.innerHTML = renderPage(page, index + 1);
+  for (const el of pageEls) el.classList.toggle("active", el.dataset.page === page.id);
   for (const a of nav.querySelectorAll("a")) {
     if (a.hash === `#${page.id}`) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");

@@ -2,7 +2,7 @@
 
 My academic site. Live at [ethanwong.ca](https://ethanwong.ca).
 
-TypeScript compiled with `tsc`. No framework and no bundler; the browser loads the output as native ES modules.
+TypeScript compiled with `tsc`. No framework and no bundler; the browser loads the output as native ES modules. `npm run build` also renders the content into `index.html`, so it's in the page source for search engines and link previews. The email is the one exception: it's added in the browser, to keep it away from scrapers.
 
 ## Updating the content
 
@@ -46,10 +46,11 @@ public/               # copied as-is to the site root
 src/
   content.ts          # all the content
   types.ts            # the shape of that content
-  main.ts             # entry: sidebar, nav, hash routing (#experience …)
+  main.ts             # entry: adds the email, hash routing (#experience …)
   render/
     html.ts           #   escaping and link helpers
     sections.ts       #   one renderer per section kind, plus numbering
+    site.ts           #   the nav and every page (pre-rendered by the build)
     sidebar.ts
     links.ts          #   sidebar links, incl. the split-up email
   shop/               # the noodle shop page
@@ -61,6 +62,6 @@ src/
     layout.ts         #   wide and tall (phone) layouts
     pixel.ts          #   drawing helpers
 scripts/
-  build.ts            # public/ → build/, src/ → build/js/
+  build.ts            # public/ → build/, src/ → build/js/, content → index.html
   dev.ts              # local server + tsc --watch
 ```

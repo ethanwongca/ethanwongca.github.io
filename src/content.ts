@@ -51,11 +51,11 @@ const ABOUT = [
 
 // Newest first.
 const NEWS: NewsItem[] = [
-  // TODO: add when the paper is accepted, e.g. { when: "2027", text: ["Paper accepted at ACL 2027."] },
-  { when: "2026", text: ["Started my MSc at UofT with Dr. Yang Xu."] },
-  { when: "2026", text: ["Joined Electronic Arts as an AI Engineer Intern."] },
-  { when: "2026", text: ["Graduated from UBC with a BSc in Computer Science."] },
-  { when: "2025", text: ["Joined Amazon as a Business Intelligence Engineer Intern."] },
+  // TODO: add when the paper is accepted, e.g. { when: "May 2027", text: ["Paper accepted at ACL 2027."] },
+  { when: "Sep 2026", text: ["Started my MSc at UofT with Dr. Yang Xu."] },
+  { when: "May 2026", text: ["Joined Electronic Arts as an AI Engineer Intern."] },
+  { when: "May 2026", text: ["Graduated from UBC with a BSc in Computer Science."] },
+  { when: "May 2025", text: ["Joined Amazon as a Business Intelligence Engineer Intern."] },
 ];
 
 const PUBLICATIONS: Publication[] = [

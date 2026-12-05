@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Ethan Parker Wong">
-<meta name="description" content="Ethan Parker Wong, MSc Computer Science at the University of Toronto and the Vector Institute.">
+<meta name="description" content="Ethan Wong (Ethan Parker Wong): MSc Computer Science student at the University of Toronto and Faculty Affiliate Researcher at the Vector Institute, working on cultural NLP and cognitive science. Previously at Electronic Arts, Amazon and the United Nations.">
 <meta name="theme-color" content="#0b3d91">
 <title>Ethan Parker Wong</title>
 <link rel="canonical" href="https://ethanwong.ca/">
@@ -20,22 +20,51 @@
 <link rel="manifest" href="manifest.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="styles/site.css">
+<!-- Marks that JavaScript is running, so only the current page shows (see .page in site.css). -->
+<script>document.documentElement.classList.add("js");</script>
+<!-- Who this is, for search engines: lets "Ethan Wong" and past employers lead here. No email, on purpose. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ethan Parker Wong",
+  "alternateName": "Ethan Wong",
+  "givenName": "Ethan",
+  "additionalName": "Parker",
+  "familyName": "Wong",
+  "url": "https://ethanwong.ca/",
+  "image": "https://ethanwong.ca/headshot.jpg",
+  "jobTitle": "MSc Student in Computer Science",
+  "affiliation": [
+    { "@type": "CollegeOrUniversity", "name": "University of Toronto", "url": "https://web.cs.toronto.edu/" },
+    { "@type": "ResearchOrganization", "name": "Vector Institute", "url": "https://vectorinstitute.ai/" }
+  ],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "University of British Columbia", "url": "https://www.cs.ubc.ca/" },
+    { "@type": "CollegeOrUniversity", "name": "McGill University", "url": "https://www.cs.mcgill.ca/" },
+    { "@type": "Organization", "name": "Electronic Arts", "url": "https://www.ea.com/" },
+    { "@type": "Organization", "name": "Amazon", "url": "https://www.amazon.science/" },
+    { "@type": "Organization", "name": "United Nations", "url": "https://unite.un.org/" }
+  ],
+  "knowsAbout": ["Natural language processing", "Cultural NLP", "Cognitive science", "Large language models", "Mechanistic interpretability", "Human-AI interaction"],
+  "sameAs": [
+    "https://scholar.google.com/citations?user=6uV1dXIAAAAJ",
+    "https://github.com/ethanwongca",
+    "https://www.linkedin.com/in/ethanwongca/"
+  ]
+}
+</script>
 <script type="module" src="js/main.js"></script>
 </head>
 <body>
-<!-- Markup only. Content comes from src/content.ts; src/main.ts fills these in. -->
+<!-- Markup only. The build fills these in from src/content.ts; src/main.ts adds the email and switches pages. -->
 <div class="shell">
   <aside class="sidebar" id="sidebar"></aside>
   <div class="main">
     <nav class="nav" id="nav" aria-label="Sections"></nav>
-    <main class="content" id="content">
-      <noscript><p class="prose">This site needs JavaScript to show its content. You can also find me on
-        <a href="https://scholar.google.com/citations?user=6uV1dXIAAAAJ&hl=en">Google Scholar</a>,
-        <a href="https://github.com/ethanwongca">GitHub</a> and
-        <a href="https://www.linkedin.com/in/ethanwongca/">LinkedIn</a>.</p></noscript>
-    </main>
+    <main class="content" id="content"></main>
     <footer class="footer"><a href="shop.html"><span aria-hidden="true">🍜</span> Visit the noodle shop</a></footer>
   </div>
 </div>

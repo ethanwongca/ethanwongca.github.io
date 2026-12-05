@@ -1,5 +1,6 @@
 // Local preview at http://localhost:3000 (or the next free port). Recompiles TypeScript on save; files in
-// public/ are served straight from public/, so HTML and CSS edits show on refresh without a rebuild.
+// public/ are served straight from public/, so HTML and CSS edits show on refresh without a rebuild. That
+// index.html isn't pre-rendered, so main.ts renders the content in the browser; `npm run build` shows the real output.
 import { spawn, type ChildProcess } from "node:child_process";
 import { createReadStream, existsSync, statSync } from "node:fs";
 import { createServer } from "node:http";
@@ -33,8 +34,8 @@ server.on("error", (err: NodeJS.ErrnoException) => {
 });
 
 // Build and start watching only once the server is up, so a failed start leaves nothing running behind.
-server.on("listening", () => {
-  build();
+server.on("listening", async () => {
+  await build();
   watcher = spawn(process.execPath, [tsc, "-p", root, "--watch", "--preserveWatchOutput"], { stdio: "inherit" });
   console.log(`\nPreview: http://localhost:${port}  (Ctrl+C to stop)\n`);
 });
